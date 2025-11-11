@@ -1,0 +1,5 @@
+.next
+.vercel
+.netlify
+node_modules
+on-build-complete.json
